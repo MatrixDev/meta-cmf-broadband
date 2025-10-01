@@ -1,0 +1,5 @@
+
+inherit coverity
+
+DEPENDS += " nanomsg"
+
